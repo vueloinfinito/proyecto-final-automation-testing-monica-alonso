@@ -1,0 +1,30 @@
+{
+  "valid_customer": {
+    "first_name": "Monica",
+    "last_name": "Alonso",
+    "postal_code": "1425"
+  },
+  "invalid_customers": [
+    {
+      "case_id": "CHK-N1",
+      "first_name": "",
+      "last_name": "Alonso",
+      "postal_code": "1425",
+      "expected_message": "First Name is required"
+    },
+    {
+      "case_id": "CHK-N2",
+      "first_name": "Monica",
+      "last_name": "",
+      "postal_code": "1425",
+      "expected_message": "Last Name is required"
+    },
+    {
+      "case_id": "CHK-N3",
+      "first_name": "Monica",
+      "last_name": "Alonso",
+      "postal_code": "",
+      "expected_message": "Postal Code is required"
+    }
+  ]
+}
