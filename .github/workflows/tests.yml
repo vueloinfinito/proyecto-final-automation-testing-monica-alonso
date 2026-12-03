@@ -1,0 +1,38 @@
+name: Pruebas automatizadas
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    env:
+      HEADLESS: "true"  # Chrome sin ventana en el runner
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar pruebas (UI y API)
+        run: pytest
+
+      - name: Guardar reporte, capturas y logs como artefactos
+        if: always()  # también cuando hay pruebas fallidas
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-de-ejecucion
+          path: |
+            reports/
+            screenshots/
+            logs/
+          if-no-files-found: warn
