@@ -6,7 +6,7 @@ __pycache__/
 .pytest_cache/
 
 # Evidencias generadas durante la ejecución
-reports/*.html
+# reports/reporte.html SÍ se versiona: es la evidencia de la última ejecución
 screenshots/*.png
 logs/*.log
 
