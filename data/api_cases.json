@@ -1,0 +1,15 @@
+{
+  "valid_post_ids": [1, 50, 100],
+  "missing_post_ids": [0, 101, 99999],
+  "new_post": {
+    "title": "Pre-entrega aprobada",
+    "body": "Prueba de creación de un recurso desde el framework de Monica",
+    "userId": 1
+  },
+  "updated_post": {
+    "id": 1,
+    "title": "Título actualizado",
+    "body": "Contenido actualizado",
+    "userId": 1
+  }
+}
