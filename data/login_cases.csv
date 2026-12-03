@@ -1,0 +1,6 @@
+case_id,username,password,expected,expected_message
+LOGIN-01,standard_user,secret_sauce,success,
+LOGIN-02,locked_out_user,secret_sauce,error,"Sorry, this user has been locked out"
+LOGIN-03,usuario_inexistente,clave_incorrecta,error,Username and password do not match any user in this service
+LOGIN-04,standard_user,,error,Password is required
+LOGIN-05,,secret_sauce,error,Username is required
